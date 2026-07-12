@@ -1,0 +1,8 @@
+subinfo_fields: [{name: subject_id, type: int, constraints: {min: 101, max: 999, digits: 3}}]
+subinfo_mapping: {subject_id: Participant ID}
+window: {size: [1280, 800], units: deg, screen: 0, bg_color: "#101216", fullscreen: false}
+task: {task_name: Psychological Refractory Period Task, save_path: ./outputs/sim, language: English, total_blocks: 2, total_trials: 40, trial_per_block: 20, conditions: [soa_50, soa_150, soa_300, soa_600, soa_1000], key_list: [f, j, k, l], seed_mode: same_across_sub, delta: 0.0, plan_seed: 70070, practice_repetitions_per_cell: 1, scored_repetitions_per_cell: 1}
+timing: {fixation_duration: 0.1, response_window: 0.4, iti_duration: 0.1}
+stimuli: {instruction: {type: text, text: "Press SPACE"}, fixation: {type: text, text: "+"}, letter: {type: text, text: X}, tone_low: {type: sound, file: assets/tone_low.wav}, tone_high: {type: sound, file: assets/tone_high.wav}, practice_summary: {type: text, text: "Press SPACE"}, good_bye: {type: text, text: "{a1} {a2} {effect}"}}
+triggers: {map: {experiment_start: 1, block_start: 10, fixation: 20, tone_low: 30, tone_high: 31, letter_x: 40, letter_o: 41, response_f: 50, response_j: 51, response_k: 52, response_l: 53, timeout: 60, iti: 70, block_end: 90, experiment_end: 99}, driver: {type: serial_url, url: "loop://"}, policy: {strict: false}}
+sim: {output_dir: outputs/sim, seed: 70070, participant_id: sim001, session_id: sub-sim001_task-prp_seed70070, log_path: outputs/sim/sub-sim001_task-prp_seed70070_sim_events.jsonl, policy: warn, default_rt_s: 0.01, clamp_rt: true, enable_scaling: true, timing_scale: 0.05, min_frames: 1, responder: {type: scripted, kwargs: {key: f, rt_s: 0.001}}}

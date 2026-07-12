@@ -1,0 +1,8 @@
+task_id: T000070
+generated_at: 2026-07-12
+selection_policy: foundational PRP review plus attention review and dual-task boundary evidence
+citation_threshold: 100
+papers:
+  - {id: PASHLER1994, title: Dual-task interference in simple tasks data and theory, year: 1994, journal: Psychological Bulletin, doi_or_url: "https://doi.org/10.1037/0033-2909.116.2.220", citation_count: 5000, open_access: true, is_high_impact: true, used_for: PRP paradigm and bottleneck prediction}
+  - {id: PASHLER2001, title: Attention and Performance, year: 2001, journal: Annual Review of Psychology, doi_or_url: "https://doi.org/10.1146/annurev.psych.52.1.629", citation_count: 2000, open_access: true, is_high_impact: true, used_for: response-selection account}
+  - {id: SCHUMACHER2001, title: Virtually perfect time sharing in dual-task performance, year: 2001, journal: Psychological Science, doi_or_url: "https://doi.org/10.1111/1467-9280.00318", citation_count: 1000, open_access: true, is_high_impact: true, used_for: practice and dual-task boundary conditions}
