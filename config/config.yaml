@@ -11,4 +11,4 @@ stimuli:
   tone_high: {type: sound, file: assets/tone_high.wav}
   practice_summary: {type: text, font: Arial, text: "Practice complete. Remember: tone first, answer both. Press SPACE.", color: white, height: 0.72}
   good_bye: {type: text, font: Arial, text: "Task complete\n\nTone accuracy: {a1}\nLetter accuracy: {a2}\nPRP effect (RT2 at 50 minus 1000 ms SOA): {effect} ms\n\nPress SPACE to exit.", color: white, height: 0.72}
-triggers: {map: {experiment_start: 1, block_start: 10, fixation: 20, tone_low: 30, tone_high: 31, letter_x: 40, letter_o: 41, response_f: 50, response_j: 51, response_k: 52, response_l: 53, timeout: 60, iti: 70, block_end: 90, experiment_end: 99}, driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1}, policy: {strict: false}, timing: {post_delay_s: 0.001}}
+triggers: {map: {experiment_start: 1, block_start: 10, fixation: 20, tone_low: 30, tone_high: 31, letter_x: 40, letter_o: 41, response_f: 50, response_j: 51, response_k: 52, response_l: 53, timeout: 60, iti: 70, block_end: 90, experiment_end: 99}, driver: {type: mock, print_codes: true}, policy: {strict: false}, timing: {post_delay_s: 0.001}}
