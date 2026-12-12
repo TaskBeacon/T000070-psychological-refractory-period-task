@@ -1,5 +1,5 @@
 # Task Audit Report
-Task: `T000070-psychological-refractory-period-task`  
-Verdict: no critical or serious findings
 
-The implementation preserves fixed S1-S2 onset asynchrony while allowing prioritized R1 before S2 or, if late, with S2 remaining visible before R2. RT1 and RT2 use their respective stimulus onsets. QA contains four trials at every SOA and exercised both responses at 95% accuracy. PsyFlow owns identity, timing, response capture, triggers, and context; the task-local seeded planner owns the balanced factorial schedule. Standard, TAPS, QA, scripted simulation, and sampler simulation passed.
+The original serial listener blocked K/L while waiting for F/J after S2. It also granted an extra 10 ms letter window when F/J timed out. This could suppress reversed responses, manufacture an apparent tone-first order and change RT2 distributions. The revised trial records a fixed SOA followed by one joint four-key window. The score uses first responses independently. Early K/L are invalid. Reported RT1 after S2 includes the observed flip gap.
+
+The previous audit described only scored data. Exports now include practice, and the shared deterministic shuffle, two tone crops and missing-mean logic are regression tested. A null effect requires checking endpoint counts. No claims are made about acoustic onset, psychophysical performance or hardware calibration. Native PsyFlow polls once per frame and can lose a second event from the same poll or a key at the S2 transition. The simulation responder injects one action per window. Reversed responses are covered in tests.

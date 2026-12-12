@@ -13,5 +13,9 @@ Fixation and letters are centered. S1 is auditory with fixation visible. S2 is o
 Triggers identify fixation, low/high S1, X/O S2, each response key, timeout, ITI, and boundaries.
 ## 7. Architecture Decisions (Auditability)
 Condition factors are preplanned and balanced. StimUnit `count_responses` captures responses throughout fixed-duration SOA/joint windows without shifting S2 onset. PsyFlow owns identity, timing, triggers, and context.
+
+The SOA-only labels do not specify the simultaneous letter and tone identities. The planner precompiles every factorial cell with both keys before BlockUnit consumes it. F/J and K/L are fixed protocol mappings shared by the scoring logic, prompts and trigger map. Use the observed flip gap for late R1. Trigger 60 marks silence across the entire joint window. A missing individual response is identified by its separate timeout field.
 ## 8. Inference Log
 The concrete tone frequencies (440/880 Hz), X/O mapping, five SOAs, 2-second post-S2 window, and trial counts are canonical-compatible implementation choices synthesized from the review literature.
+
+The matched 40 ms crops are an implementation choice to fit the shortest SOA on both platforms. Physical audio latency and same-frame key losses require independent device checks.
